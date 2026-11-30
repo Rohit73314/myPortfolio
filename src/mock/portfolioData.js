@@ -259,6 +259,7 @@ export const projects = [
     category: "E-commerce",
     image: shot("https://www.karzanddolls.com/"),
     link: "https://www.karzanddolls.com/",
+    altLink: "https://www.karzanddolls.com/karzOffice/login",
     github: "",
     status: "Live"
   },
@@ -291,6 +292,7 @@ export const projects = [
     category: "Corporate Website / CMS",
     image: shot("https://www.nibbleandpixel.com/"),
     link: "https://www.nibbleandpixel.com/",
+    altLink: "https://www.nibbleandpixel.com/nibblepixel_backend/login",
     github: "",
     status: "Live",
     impact:
@@ -314,6 +316,7 @@ export const projects = [
     category: "Travel Website",
     image: shot("https://fareease.in/"),
     link: "https://fareease.in/",
+    altLink: "https://crm.fareease.in/login",
     github: "",
     status: "Live"
   },
@@ -363,6 +366,7 @@ export const projects = [
     category: "E-commerce",
     image: shot("https://birthdaymasti.com"),
     link: "https://birthdaymasti.com",
+    altLink: "https://www.birthdaymasti.com/birthdaymastiadmin/admin/login",
     github: "",
     status: "Live"
   },
