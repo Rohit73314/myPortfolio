@@ -301,28 +301,8 @@ export const projects = [
     github: "",
     status: "Live"
   },
-  {
+   {
     id: 8,
-    title: "Alumni Tracking System",
-    subtitle: "Alumni Management Platform",
-    description:
-      "A comprehensive system to manage alumni data and improve engagement. Features include profile management, event coordination and networking capabilities.",
-    features: [
-      "Alumni profile management",
-      "Event coordination and RSVP system",
-      "Networking and messaging features",
-      "Job board for alumni opportunities",
-      "Analytics dashboard for engagement metrics"
-    ],
-    technologies: ["PHP", "Laravel", "MySQL", "Bootstrap"],
-    category: "Web Application",
-    image: "",
-    link: "https://rohit73314.github.io/alumni-tracking-system/",
-    github: "",
-    status: "Completed"
-  },
-  {
-    id: 9,
     title: "VisaDesk",
     subtitle: "AI-Powered Visa Processing CRM & B2B/B2C Portal",
     description:
@@ -367,7 +347,7 @@ export const projects = [
     impact: "Automates visa checklist verification, AI document review, and multi-portal B2B/B2C workflows"
   },
     {
-    id: 10,
+    id: 9,
     title: "Nibble & Pixel",
     subtitle: "Creative Agency Website with Custom Laravel CMS",
     description:
@@ -398,7 +378,27 @@ export const projects = [
     github: "",
     status: "Live",
     impact: "Headless CMS for an agency serving 250+ brands — the team publishes services, portfolio & blogs without code changes"
-  }  
+  } ,
+  {
+    id: 10,
+    title: "Alumni Tracking System",
+    subtitle: "Alumni Management Platform",
+    description:
+      "A comprehensive system to manage alumni data and improve engagement. Features include profile management, event coordination and networking capabilities.",
+    features: [
+      "Alumni profile management",
+      "Event coordination and RSVP system",
+      "Networking and messaging features",
+      "Job board for alumni opportunities",
+      "Analytics dashboard for engagement metrics"
+    ],
+    technologies: ["PHP", "Laravel", "MySQL", "Bootstrap"],
+    category: "Web Application",
+    image: "",
+    link: "https://rohit73314.github.io/alumni-tracking-system/",
+    github: "",
+    status: "Completed"
+  }
 ];
 
 export const skills = {
