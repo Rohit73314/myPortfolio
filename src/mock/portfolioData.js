@@ -109,36 +109,13 @@ export const projects = [
     category: "SaaS / CRM",
     image: shot("https://www.travobyte.com/"),
     link: "https://www.travobyte.com/",
+    altLink: "https://crm.travobyte.com/",
     github: "",
     status: "Live",
     impact: "Subscription SaaS with AI-built packages — 10,00+ bookings handled monthly"
   },
   {
     id: 2,
-    title: "Metairfare CRM",
-    subtitle: "Flight Lead & Customer CRM",
-    description:
-      "Internal flight CRM for Metairfare that captures every enquiry, routes leads to the right agent and runs daily / weekly conversion & revenue reports for the management team.",
-    longDescription:
-      "A dedicated CRM for Metairfare's flight desk. The platform centralises lead capture , customer profiles, follow-ups and ticketing — and pushes role-based reports that show conversion, source ROI and agent performance.",
-    features: [
-      "Lead capture from multiple sources with auto assignment",
-      "Customer 360 profile with travel history & notes",
-      "Revenue dashboard for management",
-      "Daily / weekly / monthly lead reporting with filters",
-      "Role-based access for Sales, Supervisor & Admin"
-    ],
-    technologies: ["Laravel", "PHP", "MySQL", "REST APIs", "Bootstrap"],
-    category: "CRM / Aviation",
-    image: shot("https://crm.metairfare.com/login"),
-    link: "https://crm.metairfare.com/login",
-    altLink: "https://www.metairfare.com/",
-    github: "",
-    status: "Live",
-    impact: "Single source of truth for Metairfare's flight sales team"
-  },
-  {
-    id: 3,
     title: "Punjab Aviation",
     subtitle: "Flight Inventory & Booking Platform",
     description:
@@ -162,7 +139,7 @@ export const projects = [
     impact: "Powers an aviation business with its own inventory & booking engine"
   },
   {
-    id: 4,
+    id: 3,
     title: "Brhamman",
     subtitle: "Multi-API Hotel Booking Platform",
     description:
@@ -200,7 +177,7 @@ export const projects = [
     impact: "Unified hotel inventory across 3 major suppliers + own inventory"
   },
   {
-    id: 5,
+    id: 4,
     title: "Fareease",
     subtitle: "B2C Flight, Hotel & Holiday Booking Site",
     description:
@@ -222,7 +199,7 @@ export const projects = [
     status: "Live"
   },
   {
-    id: 6,
+    id: 5,
     title: "FFD Travels",
     subtitle: "Travel Agency Storefront & Enquiry Engine",
     description:
@@ -266,7 +243,7 @@ export const projects = [
   //   status: "Live"
   // },
   {
-    id: 7,
+    id: 6,
     title: "Birthdaymasti",
     subtitle: "E-commerce Cake Ordering Platform",
     description:
@@ -291,7 +268,7 @@ export const projects = [
     status: "Live"
   },
   {
-    id: 8,
+    id: 7,
     title: "Karzandolls",
     subtitle: "E-commerce — Diecast models, action figures, collectibles",
     description:
@@ -325,7 +302,7 @@ export const projects = [
     status: "Live"
   },
   {
-    id: 9,
+    id: 8,
     title: "Alumni Tracking System",
     subtitle: "Alumni Management Platform",
     description:
@@ -343,7 +320,85 @@ export const projects = [
     link: "https://rohit73314.github.io/alumni-tracking-system/",
     github: "",
     status: "Completed"
-  }
+  },
+  {
+    id: 9,
+    title: "VisaDesk",
+    subtitle: "AI-Powered Visa Processing CRM & B2B/B2C Portal",
+    description:
+      "End-to-end visa management platform combining a public visa checklist & application storefront, a B2C customer tracking portal, a B2B agent workspace with wallet billing, and an AI-assisted staff CRM.",
+    longDescription:
+      "VisaDesk streamlines the complete visa lifecycle across three portals — Public Site, B2B Agent Portal, and Internal Staff CRM. Customers and agents can look up country-specific checklists, download application forms, bulk-upload documents with AI-assisted verification and combined passport detection, pay via Razorpay or agent wallets, and track application progress in real time.",
+    features: [
+      "Dynamic Visa Checklist & Country Master with downloadable PDF application forms and B2B/B2C fee structures",
+      "AI-powered document verification, bulk-upload auto-classification, combined passport front/back detection, and one-click staff approval",
+      "Encrypted document storage (AES-256-GCM) with SHA-256 integrity checks and per-file AI privacy locks",
+      "Multi-portal RBAC for Super Admin, Manager, Executive, Accountant, B2B Agents (KYC + Wallet), and B2C Customers",
+      "Razorpay payment gateway & webhook integration, agent wallet ledger, and automated PDF invoicing",
+      "Lead capture & scoring, follow-up tracking, embassy status monitoring, and automated email/messaging workflows"
+    ],
+    technologies: [
+      "Laravel 12",
+      "PHP 8.2",
+      "MySQL",
+      "Blade",
+      "JavaScript",
+      "Bootstrap",
+      "REST APIs",
+      "Razorpay",
+      "AI Integration"
+    ],
+    integrations: [
+      "Razorpay Payments & Webhooks",
+      "AI Document Verification",
+      "Embassy Monitor",
+      "Email / Messaging"
+    ],
+    highlights: [
+      { label: "AI Document Review", icon: "ai" },
+      { label: "Razorpay & Wallets", icon: "razorpay" },
+      { label: "B2B + B2C CRM", icon: "crm" }
+    ],
+    category: "SaaS / CRM",
+    image: "",
+    link: "",
+    github: "",
+    status: "In Development",
+    impact: "Automates visa checklist verification, AI document review, and multi-portal B2B/B2C workflows"
+  },
+    {
+    id: 10,
+    title: "Nibble & Pixel",
+    subtitle: "Creative Agency Website with Custom Laravel CMS",
+    description:
+      "Corporate website for a Delhi-based product photography & digital agency — a fast Next.js frontend backed by a custom Laravel admin panel that manages services, portfolio, blogs, careers and enquiries.",
+    longDescription:
+      "Nibble & Pixel serves 250+ brands with product photography, e-commerce development and performance marketing. The site pairs a fast, SEO-focused Next.js frontend with a custom Laravel CMS. The agency's team uses the admin panel to update service landing pages, category-wise portfolio galleries, blogs, job openings and client case studies without writing code. Every contact and WhatsApp enquiry is captured for follow-up.",
+    features: [
+      "Next.js frontend with optimised images and SEO meta / Open Graph tags",
+      "Custom Laravel admin panel (secure login, password reset, CSRF protection)",
+      "Dynamic service & photoshoot landing pages (product, model, jewellery, Amazon, etc.)",
+      "Category-wise portfolio management (Fashion, Food, Electronics, Home Decor, Pharmacy...)",
+      "Blog module with SEO-friendly URLs",
+      "Careers section with job postings",
+      "Client case studies, brand logos & testimonials managed from admin",
+      "Contact & enquiry lead capture with WhatsApp click-to-chat",
+      "Mega-menu navigation and mobile-first responsive design"
+    ],
+    technologies: ["Next.js", "React", "Laravel", "PHP", "MySQL", "REST APIs"],
+    integrations: ["WhatsApp Click-to-Chat", "YouTube Embeds", "Google Reviews"],
+    highlights: [
+      { label: "Next.js + Laravel", icon: "code" },
+      { label: "Custom CMS", icon: "crm" },
+      { label: "SEO Optimised", icon: "search" }
+    ],
+    category: "Corporate Website / CMS",
+    image: shot("https://www.nibbleandpixel.com/"),
+    link: "https://www.nibbleandpixel.com/",
+    github: "",
+    status: "Live",
+    impact: "Headless CMS for an agency serving 250+ brands — the team publishes services, portfolio & blogs without code changes"
+  }  
 ];
 
 export const skills = {
